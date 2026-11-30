@@ -1,34 +1,44 @@
--- 1. Define all Vimtex configurations
--- (These must be defined as globals since Vimtex does not use a setup() function)
-
 -- Viewer settings
 vim.g.vimtex_view_method = "zathura"
--- vim.g.vimtex_context_pdf_viewer = "okular" -- External PDF viewer for the Vimtex menu
+-- vim.g.vimtex_context_pdf_viewer = "okular"
 
 -- Formatting settings
--- vim.g.vimtex_format_enabled = true              -- Enable formatting with latexindent
--- vim.g.vimtex_format_program = 'latexindent'
+-- vim.g.vimtex_format_enabled = true
+-- vim.g.vimtex_format_program = "latexindent"
 
 -- Indentation settings
-vim.g.vimtex_indent_enabled = false -- Disable auto-indent from Vimtex
-vim.g.tex_indent_items = false -- Disable indent for enumerate
-vim.g.tex_indent_brace = false -- Disable brace indent
+vim.g.vimtex_indent_enabled = false
+vim.g.tex_indent_items = false
+vim.g.tex_indent_brace = false
+
+-- Compiler backend
+vim.g.vimtex_compiler_method = "latexmk"
+
+-- LaTeX engine selection
+vim.g.vimtex_compiler_latexmk_engines = {
+  _ = "-lualatex", -- Default engine
+  -- _ = "-xelatex", -- Alternative default engine
+
+  pdflatex = "-pdf",
+  lualatex = "-lualatex",
+  luatex = "-lualatex",
+  xelatex = "-xelatex",
+}
 
 -- Compiler settings
-vim.g.vimtex_compiler_method = "latexmk" -- Explicit compiler backend selection
-vim.g.vimtex_compiler_latexmk = { -- latexmk configuration
-  build_dir = "build", -- Build artifacts directory
-  out_dir = "", -- Output directory for PDF and aux files
-  aux_dir = "build", -- Auxiliary files directory
+vim.g.vimtex_compiler_latexmk = {
+  out_dir = "build",
+  aux_dir = "build",
   options = {
-    "-interaction=nonstopmode", -- Don't stop on errors
-    "-file-line-error", -- Better error messages
-    "-synctex=1", -- Enable SyncTeX
-    "-outdir=build",
+    "-verbose",
+    "-interaction=nonstopmode",
+    "-file-line-error",
+    "-synctex=1",
   },
 }
 
-vim.g.vimtex_quickfix_ignore_filters = { -- Filter out common noise
+-- Quickfix filters
+vim.g.vimtex_quickfix_ignore_filters = {
   "warning",
   "Underfull",
   "Overfull",
@@ -37,6 +47,7 @@ vim.g.vimtex_quickfix_ignore_filters = { -- Filter out common noise
   "Package hyperref Warning",
 }
 
+-- Log filters
 vim.g.vimtex_log_ignore = {
   "LaTeX Warning",
   "Missing",
@@ -47,10 +58,10 @@ vim.g.vimtex_log_ignore = {
 }
 
 -- Other settings
-vim.g.vimtex_mappings_enabled = true -- Enable default mappings (note: your comment originally said "Disable", but `true` enables them)
-vim.g.tex_flavor = "latex" -- Set file type for TeX files
+vim.g.vimtex_mappings_enabled = true
+vim.g.tex_flavor = "latex"
 
--- 2. Load the plugin
+-- Load VimTeX
 vim.pack.add({
   "https://github.com/lervag/vimtex",
 })
