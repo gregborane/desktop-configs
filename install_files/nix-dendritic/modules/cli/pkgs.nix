@@ -16,6 +16,7 @@
         zip
         innoextract
         killall
+        gdb
         heaptrack
         haskellPackages.gio
         nix-index
