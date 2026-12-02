@@ -67,7 +67,7 @@
               # export __GLX_VENDOR_LIBRARY_NAME=nvidia
               
               if [ -z "$WAYLAND_DISPLAY" ] && [ "$(tty)" = "/dev/tty1" ]; then
-              exec sway
+              exec heaptrack sway
               fi
           fi
         '';

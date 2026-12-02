@@ -21,16 +21,18 @@ gaps outer 1
 
 animation_duration_ms 250
 
+blur disable 
+shadows disable
 corner_radius 0
 
-for_window [app_id="com.Util"] {
-    shadows enable
-    shadow_offset 0 0
-    shadow_blur_radius 35
-    shadow_color #000000FF
-    shadow_inactive_color #000000FF
-    shadows_on_csd enable
-}
+#for_window [app_id="com.Util"] {
+#    shadows enable
+#    shadow_offset 0 0
+#    shadow_blur_radius 35
+#    shadow_color #000000FF
+#    shadow_inactive_color #000000FF
+#    shadows_on_csd enable
+#}
 
 # ---------------------------------------------------
 # Monitors
@@ -78,7 +80,7 @@ for_window [app_id="^.*"] inhibit_idle fullscreen
 # -----------------------------------------------------------------------------
 
 exec noctalia
-exec swaymonad --default-layout tall
+#exec swaymonad --default-layout tall
 exec dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP=sway
 
 # --------

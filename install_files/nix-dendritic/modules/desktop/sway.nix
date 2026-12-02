@@ -19,7 +19,7 @@
       xwayland.enable = true;
       wrapperFeatures.gtk = true;
       extraPackages = [
-        # inputs.swaymonad.packages.${pkgs.stdenv.hostPlatform.system}.swaymonad
+        inputs.swaymonad.packages.${pkgs.stdenv.hostPlatform.system}.swaymonad
       ];
     };
   };
