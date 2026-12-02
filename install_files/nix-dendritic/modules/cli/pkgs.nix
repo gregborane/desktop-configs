@@ -16,6 +16,7 @@
         zip
         innoextract
         killall
+        heaptrack
         haskellPackages.gio
         nix-index
         appimage-run
