@@ -25,7 +25,7 @@ local function toggle_telescope(harpoon_files)
     prompt_title = "Working List", -- Fixed typo from original (promt_title -> prompt_title)
   })
 
-  require("telescope.pickers")
+  require("telescope.pidckers")
     .new(opts, {
       finder = require("telescope.finders").new_table({
         results = file_paths,
@@ -46,7 +46,7 @@ local map = vim.keymap.set
 map("n", "<leader>a", function()
   harpoon:list():add()
 end, { desc = "Harpoon Add" })
-map("n", "<C-e>", function()
+map("n", "<leader>e", function()
   harpoon.ui:toggle_quick_menu(harpoon:list())
 end, { desc = "Harpoon Menu" })
 map("n", "<leader>fl", function()
