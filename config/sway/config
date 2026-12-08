@@ -80,7 +80,7 @@ for_window [app_id="^.*"] inhibit_idle fullscreen
 # -----------------------------------------------------------------------------
 
 exec noctalia
-#exec swaymonad --default-layout tall
+exec swaymonad --default-layout tall
 exec dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP=sway
 
 # --------

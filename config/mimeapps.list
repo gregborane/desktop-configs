@@ -37,4 +37,5 @@ message/rfc822=userapp-Thunderbird-H048Y3.desktop
 x-scheme-handler/net.thunderbird=userapp-Thunderbird-XNLAZ3.desktop
 
 inode/directory=thunar.desktop
+x-scheme-handler/discord=vesktop.desktop
 

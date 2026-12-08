@@ -9,6 +9,7 @@
         qbittorrent
         localsend
         gimp
+        discord
         file-roller
         loupe
         libsForQt5.qt5ct
