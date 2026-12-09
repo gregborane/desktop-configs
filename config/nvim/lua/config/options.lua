@@ -21,8 +21,5 @@ vim.keymap.set("i", "<C-c>", "<Esc>")
 set.scrolloff = 20
 
 -- remove swap files
-vim.opt.swapfile = false
-
+set.swapfile = false
 vim.g.vscode = false
-
-vim.g.vimtex_compiler_method = "tectonic"
