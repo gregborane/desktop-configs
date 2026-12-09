@@ -1,4 +1,3 @@
--- 1. Add the main plugin and its dependencies
 vim.pack.add({
   "https://github.com/rafamadriz/friendly-snippets",
   "https://github.com/saghen/blink.lib",
@@ -6,11 +5,9 @@ vim.pack.add({
 })
 
 local cmp = require("blink.cmp")
-cmp.build():pwait()
-
 cmp.setup({
   keymap = {
-    preset = "none",
+    preset = "default",
 
     -- Keep Ctrl-based navigation
     ["<C-space>"] = { "show", "show_documentation", "hide_documentation" },
@@ -34,7 +31,7 @@ cmp.setup({
     keyword = { range = "full" },
     list = {
       selection = {
-        preselect = true,
+        preselect = false,
         auto_insert = false,
       },
     },
@@ -49,11 +46,9 @@ cmp.setup({
   },
 
   cmdline = {
+    enabled = true,
     keymap = {
-      preset = "none",
-
-      ["<Tab>"] = { "show", "select_next", "fallback" },
-      ["<S-Tab>"] = { "show", "select_prev", "fallback" },
+      preset = "cmdline",
     },
 
     completion = {
@@ -61,9 +56,7 @@ cmp.setup({
         selection = { preselect = false, auto_insert = false },
       },
       menu = {
-        auto_show = function()
-          return vim.fn.getcmdtype() == ":"
-        end,
+        auto_show = true,
       },
       ghost_text = { enabled = false },
     },

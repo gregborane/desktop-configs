@@ -1,6 +1,5 @@
 -- 1. Load the plugin and its dependency
 vim.pack.add({
-  { src = "https://github.com/mason-org/mason.nvim" },
   { src = "https://github.com/stevearc/conform.nvim" },
 })
 
@@ -28,17 +27,15 @@ local opts = {
     latex = { "tex-fmt" },
     tex = { "tex-fmt" },
     bib = { "tex-fmt" },
-    -- Note: Neovim's default filetype for Python is `python`, not `py`.
-    -- Changed here to ensure it actually triggers for Python files.
-    python = { "ruff" },
+    python = { "ruff_format" },
   },
   formatters = {
     injected = { options = { ignore_errors = true } },
-    },
+  },
   format_on_save = {
-  timeout_ms = 3000,
-  lsp_format = "fallback",
-},
+    timeout_ms = 3000,
+    lsp_format = "fallback",
+  },
 }
 
 -- 4. Execute setup
