@@ -7,6 +7,7 @@
     {
       users.users.greg.packages = (with pkgs; [
         qbittorrent
+        foot
         localsend
         gimp
         discord
