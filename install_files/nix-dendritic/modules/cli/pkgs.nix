@@ -29,7 +29,6 @@
       fd
       fzf
       less
-      proton-ge-bin
       codex
       ripgrep
       starship
