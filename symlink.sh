@@ -9,6 +9,7 @@ configs=(
     btop
     sway
     Thunar
+    foot
     noctalia
     fastfetch
     background

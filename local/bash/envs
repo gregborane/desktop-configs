@@ -1,6 +1,8 @@
 # ENV variables for bash etc
 export SUDO_EDITOR="nvim"
 
+export allowUnfree=TRUE
+
 export CLIPROXY_API_KEY="$(cat /var/lib/cliproxyapi-client-key)"
 
 export TERMINFO="/usr/share/terminfo"
