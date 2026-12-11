@@ -7,4 +7,5 @@
       pkgs.proton-ge-bin
     ];
   };
+};
 }
