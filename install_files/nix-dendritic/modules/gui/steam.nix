@@ -1,6 +1,6 @@
 { ... }:
 {
-  flake.modules.nixos.stea, = { pkgs, ... }: {
+  flake.modules.nixos.steam = { pkgs, ... }: {
     programs.steam = {
     enable = true;
     extraCompatPackages = [
