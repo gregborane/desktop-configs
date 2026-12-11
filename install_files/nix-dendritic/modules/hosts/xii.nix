@@ -26,6 +26,7 @@
         gui-packages
         serein
         thunar
+        steam
         wine 
         zapfast
         zotero
