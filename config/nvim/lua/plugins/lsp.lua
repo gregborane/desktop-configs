@@ -6,7 +6,7 @@ vim.pack.add({
 
 require("plugins.mason")
 
-local servers = { "lua_ls", "basedpyright", "texlab", "ltex_plus", "bashls" }
+local servers = { "lua_ls", "basedpyright", "bashls" }
 
 vim.diagnostic.config({
 	underline = false,

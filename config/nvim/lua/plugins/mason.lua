@@ -12,7 +12,7 @@ require("mason").setup()
 
 -- Mason owns standalone formatters; mason-lspconfig owns language servers.
 local mr = require("mason-registry")
-local tools = { "stylua", "shfmt", "ruff", "tex-fmt", "shellcheck" }
+local tools = { "stylua", "shfmt", "ruff", "shellcheck" }
 mr.refresh(function()
 	for _, tool in ipairs(tools) do
 		local p = mr.get_package(tool)

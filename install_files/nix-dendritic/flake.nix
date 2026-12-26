@@ -19,7 +19,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    neovim-nightly-overlay.url = "github:nix-community/neovim-nightly-overlay";
+    neovim-nightly-overlay.url = "github:nix-community/neovim-nightly-overlay/3888eebc37811d35dfe4dd17c0c136635c4e3fc9";
 
     serein = {
       url = "github:ViceVerse-cz/Serein";
