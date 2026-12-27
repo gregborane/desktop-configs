@@ -2,7 +2,7 @@
 { inputs, ... }: {
   flake.modules.nixos.sway = { pkgs, ... }: 
     let
-      channel = inputs.nixpkgs-unstable.legacyPackages.${pkgs.stdenv.hostPlatform.system};
+      channel = inputs.nixpkgs-stable.legacyPackages.${pkgs.stdenv.hostPlatform.system};
     in {
     xdg.portal = {
       enable = true;
@@ -15,7 +15,7 @@
 
     programs.sway = {
       enable = true;
-      package = channel.swayfx;
+      package = channel.sway;
       xwayland.enable = true;
       wrapperFeatures.gtk = true;
       extraPackages = [
