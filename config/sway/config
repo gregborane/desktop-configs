@@ -13,18 +13,17 @@ set $browser xdg-browser-exec
 
 include /etc/sway/config.d/*
 include ~/.config/sway/noctalia
-font SF Mono 12
 default_border pixel 1
 default_floating_border pixel 1
 gaps inner 1
 gaps outer 1
 
-animation_duration_ms 250
-
-blur disable 
-shadows disable
-corner_radius 0
-
+#animation_duration_ms 250
+#
+#blur disable 
+#shadows disable
+#corner_radius 0
+#
 #for_window [app_id="com.Util"] {
 #    shadows enable
 #    shadow_offset 0 0

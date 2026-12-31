@@ -38,4 +38,5 @@ x-scheme-handler/net.thunderbird=userapp-Thunderbird-XNLAZ3.desktop
 
 inode/directory=thunar.desktop
 x-scheme-handler/discord=vesktop.desktop
+x-scheme-handler/discord-1216669957799018608=discord-1216669957799018608.desktop
 

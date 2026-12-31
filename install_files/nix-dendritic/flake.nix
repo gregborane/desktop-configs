@@ -1,5 +1,5 @@
 {
-  description = "Sway and Noctalia on xii";
+  description = "xii flakes";
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
@@ -33,6 +33,11 @@
 
     omnisearch = {
       url = "git+https://git.voidarc.co.uk/voidarc/omnisearch";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    oxwc = {
+      url = "git+https://github.com/tonybanters/oxwc";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
