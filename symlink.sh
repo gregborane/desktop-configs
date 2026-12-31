@@ -20,6 +20,7 @@ configs=(
     gtk-4.0
     qt5ct
     qt6ct
+    oxwc
     nvim
     starship.toml
     mimeapps.list
